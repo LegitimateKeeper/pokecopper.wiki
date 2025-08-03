@@ -1,5 +1,7 @@
 # Falkner
+
 Location: Violet City
+
 Level Cap: 
 
 Team:
@@ -13,7 +15,9 @@ Team:
 - 
 
 # Bugsy
+
 Location: Azalea Town
+
 Level Cap: 
 
 Team:
@@ -27,7 +31,9 @@ Team:
 - 
 
 # Whitney
+
 Location: Goldenrod City
+
 Level Cap: 
 
 Team:
@@ -41,7 +47,9 @@ Team:
 - 
 
 # Morty
+
 Location: Ecruteak City
+
 Level Cap: 
 
 Team:
@@ -55,7 +63,9 @@ Team:
 - 
 
 # Chuck
+
 Location: Cianwood City
+
 Level Cap: 
 
 Team:
@@ -69,7 +79,9 @@ Team:
 - 
 
 # Jasmine
+
 Location: Olivine City
+
 Level Cap: 
 
 Team:
@@ -83,7 +95,9 @@ Team:
 - 
 
 # Pryce
+
 Location: Mahogany Town
+
 Level Cap: 
 
 Team:
@@ -97,7 +111,9 @@ Team:
 - 
 
 # Clair
+
 Location: Viridian City
+
 Level Cap: 50
 
 Team:
