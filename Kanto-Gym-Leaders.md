@@ -1,5 +1,7 @@
 # Brock
+
 Location: Pewter City
+
 Level Cap: 
 
 Team:
@@ -13,7 +15,9 @@ Team:
 - 
 
 # Misty
+
 Location: Cerulean City
+
 Level Cap: 
 
 Team:
@@ -27,7 +31,9 @@ Team:
 - 
 
 # Lt. Surge
+
 Location: Vermillion City
+
 Level Cap: 
 
 Team:
@@ -41,7 +47,9 @@ Team:
 - 
 
 # Erika
+
 Location: Celadon City
+
 Level Cap: 
 
 Team:
@@ -55,7 +63,9 @@ Team:
 - 
 
 # Janine
+
 Location: Fuchsia City
+
 Level Cap: 
 
 Team:
@@ -69,7 +79,9 @@ Team:
 - 
 
 # Sabrina
+
 Location: Saffron City
+
 Level Cap: 
 
 Team:
@@ -83,7 +95,9 @@ Team:
 - 
 
 # Blaine
+
 Location: Seafoam Islands
+
 Level Cap: 
 
 Team:
@@ -97,7 +111,9 @@ Team:
 - 
 
 # Giovanni
+
 Location: Viridian City
+
 Level Cap: 50
 
 Team:
